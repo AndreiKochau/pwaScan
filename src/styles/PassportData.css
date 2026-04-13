@@ -1,0 +1,200 @@
+.passport-data {
+  flex: 1;
+  padding: 1.5rem;
+  overflow-y: auto;
+  background-color: #f5f5f5;
+}
+
+.data-card {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.data-card h2 {
+  margin-bottom: 1.5rem;
+  color: #333;
+  font-size: 1.5rem;
+}
+
+.data-section {
+  margin-bottom: 2rem;
+}
+
+.data-section h3 {
+  font-size: 1.1rem;
+  color: #667eea;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.data-field {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  align-items: center;
+}
+
+.data-field label {
+  font-weight: 600;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.data-field p {
+  color: #333;
+  padding: 0.75rem;
+  background-color: #f9f9f9;
+  border-radius: 6px;
+  border-left: 3px solid #667eea;
+}
+
+.passport-image {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin: 1rem 0;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.raw-text-container {
+  background-color: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1rem;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.raw-text {
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #333;
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0 0 0.5rem 0;
+}
+
+.text-note {
+  font-size: 0.8rem;
+  color: #999;
+  margin: 0;
+  font-style: italic;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.scan-again-button {
+  flex: 1;
+  min-width: 150px;
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.scan-again-button:hover {
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.download-button {
+  flex: 1;
+  min-width: 150px;
+  padding: 12px 24px;
+  background-color: #f0f0f0;
+  color: #333;
+  font-weight: 600;
+  border-radius: 8px;
+  border: 2px solid #ddd;
+}
+
+.download-button:hover {
+  background-color: #e8e8e8;
+}
+
+@media (max-width: 600px) {
+  .passport-data {
+    padding: 1rem;
+  }
+
+  .data-card {
+    padding: 1.5rem;
+  }
+
+  .data-field {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .scan-again-button,
+  .download-button {
+    width: 100%;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .passport-data {
+    background-color: #1a1a1a;
+  }
+
+  .data-card {
+    background-color: #2a2a2a;
+    color: #f0f0f0;
+  }
+
+  .data-card h2 {
+    color: #f0f0f0;
+  }
+
+  .data-field label {
+    color: #aaa;
+  }
+
+  .data-field p {
+    background-color: #3a3a3a;
+    color: #e0e0e0;
+  }
+
+  .download-button {
+    background-color: #3a3a3a;
+    color: #f0f0f0;
+    border-color: #555;
+  }
+
+  .download-button:hover {
+    background-color: #4a4a4a;
+  }
+
+  .raw-text-container {
+    background-color: #3a3a3a;
+    border-color: #555;
+  }
+
+  .raw-text {
+    color: #e0e0e0;
+  }
+
+  .text-note {
+    color: #888;
+  }
+}
